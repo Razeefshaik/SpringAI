@@ -40,18 +40,23 @@ public class OlympicController {
 
 
     @PostMapping
-    private List<OlympicPojo> chat(@RequestParam String message, @RequestParam boolean stuffit) throws IOException {
+    public List<OlympicPojo> chat(@RequestParam String message, @RequestParam boolean stuffit) throws IOException {
 
 
-        String sports= docsResource.getContentAsString(Charset.defaultCharset());
+        // FIX 1: Read the Prompt Template Resource to a String explicitly
+        String promptTemplate = promptResource.getContentAsString(Charset.defaultCharset());
 
+        // FIX 2: Handle the context logic outside to avoid reading file if not needed
+        String sports = stuffit ? docsResource.getContentAsString(Charset.defaultCharset()) : "";
 
         return chatClient.prompt()
-                .user(u->{
-                    u.text(promptResource);
+                .user(u -> {
+                    // FIX 3: Pass the String (promptTemplate), not the Resource object
+                    u.text(promptTemplate);
                     u.param("question", message);
-                    u.param("context", stuffit? sports:"" );
-                }).call().entity(new ParameterizedTypeReference<List<OlympicPojo>>() {
-                });
+                    u.param("context", sports);
+                })
+                .call()
+                .entity(new ParameterizedTypeReference<List<OlympicPojo>>() {});
     }
 }
