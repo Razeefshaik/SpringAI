@@ -1,0 +1,29 @@
+POST http://localhost:80/api/item
+Content-Type: application/x-www-form-urlencoded
+
+id = 99 &
+content = new-element
+
+###
+### Test Simple Chat
+POST http://localhost:8080/api/chat
+Content-Type: application/json
+
+{
+  "message": "Why is the sky blue?"
+}
+
+### Test System Chat
+POST http://localhost:8080/api/chat/system
+Content-Type: application/json
+
+{
+  "system": "You are a helpful assistant",
+  "message": "Introduce Yourself!"
+}
+
+### Chat with Form Data
+POST http://localhost:8080/olympics
+Content-Type: application/x-www-form-urlencoded
+
+message=Give list of  famous sports for olympics with genres&stuffit=true

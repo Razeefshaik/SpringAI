@@ -1,4 +1,4 @@
-package com.example.SpringAI.services;
+package com.example.SpringAI.Basics_parsers.services;
 
 import org.springframework.ai.chat.prompt.Prompt;
 import org.springframework.ai.openai.OpenAiChatModel;

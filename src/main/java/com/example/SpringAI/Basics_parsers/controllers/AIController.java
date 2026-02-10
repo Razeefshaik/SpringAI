@@ -1,7 +1,6 @@
-package com.example.SpringAI.controllers;
+package com.example.SpringAI.Basics_parsers.controllers;
 
-import com.example.SpringAI.services.AIService;
-import org.springframework.beans.factory.annotation.Autowired;
+import com.example.SpringAI.Basics_parsers.services.AIService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
