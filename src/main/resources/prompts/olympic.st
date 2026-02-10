@@ -1,16 +1,18 @@
-Use the following pieces of context to answer the question at the end. If you don't know the answer just say "I'm sorry but I don't know the answer to that".
+[INST]
+You are a helpful assistant that strictly outputs JSON.
+Use the provided context to answer the question.
 
+Context:
 {context}
 
-Question: {question}
+Question:
+{question}
 
-IMPORTANT:
-1. You must answer STRICTLY in JSON format.
-2. The output must be a JSON Array of objects.
-3. Each object must have a 'genre' (String) and 'sports' (List of Strings).
+Instructions:
+1. Answer strictly in JSON format.
+2. The output must be a valid JSON List of Objects.
+3. Each object must have the fields: "genre" and "sports".
+4. Do NOT output markdown code blocks (like ```json), just the raw JSON.
+5. If the answer is not in the context, return an empty JSON list [].
 
-Example Output:
-[
-    \{ "genre": "Winter", "sports": ["Curling", "Ice Hockey"] \},
-    \{ "genre": "Summer", "sports": ["Swimming"] \}
-]
+[/INST]

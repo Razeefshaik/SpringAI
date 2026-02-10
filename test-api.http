@@ -26,4 +26,4 @@ Content-Type: application/json
 POST http://localhost:8080/olympics
 Content-Type: application/x-www-form-urlencoded
 
-message=What sports are in the Winter Olympics&stuffit=true
+message=give list Olympics sports by their genre&stuffit=true

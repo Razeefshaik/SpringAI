@@ -1,1 +1,84 @@
-Archery, athletics, badminton, basketball , basketball 3×3, boxing, canoe slalom, canoe sprint, road cycling, cycling track, mountain biking, BMX freestyle, BMX racing, equestrian, fencing, football, golf, artistic gymnastics, rhythmic gymnastics, trampoline, handball, hockey, judo, modern pentathlon, rowing, rugby, sailing, shooting, table tennis, taekwondo, tennis, triathlon, volleyball, beach volleyball, diving, marathon swimming, artistic swimming, swimming, water polo, weightlifting,wrestling,breaking, sport climbing, skateboarding, and surfing.
+The following is a list of major Olympic Sports categorized by their Discipline (Genre).
+
+--- AQUATICS ---
+1. Artistic Swimming
+2. Diving
+3. Marathon Swimming
+4. Swimming
+5. Water Polo
+
+--- ATHLETICS ---
+1. Track & Field (Sprints, Throws, Jumps)
+2. Marathon
+3. Race Walking
+
+--- BALL SPORTS (TEAM) ---
+1. Basketball (5x5 & 3x3)
+2. Field Hockey
+3. Football (Soccer)
+4. Handball
+5. Rugby Sevens
+6. Volleyball (Indoor & Beach)
+
+--- COMBAT SPORTS ---
+1. Boxing
+2. Fencing
+3. Judo
+4. Taekwondo
+5. Wrestling (Freestyle & Greco-Roman)
+
+--- CYCLING SPORTS ---
+1. BMX Freestyle
+2. BMX Racing
+3. Mountain Bike
+4. Road Cycling
+5. Track Cycling
+
+--- GYMNASTICS ---
+1. Artistic Gymnastics
+2. Rhythmic Gymnastics
+3. Trampoline
+
+--- RACKET SPORTS ---
+1. Badminton
+2. Table Tennis
+3. Tennis
+
+--- TARGET & PRECISION SPORTS ---
+1. Archery
+2. Golf
+3. Shooting
+
+--- WATER SPORTS (NON-AQUATIC) ---
+1. Canoeing (Slalom & Sprint)
+2. Rowing
+3. Sailing
+4. Surfing
+
+--- WINTER SPORTS (ICE) ---
+1. Bobsleigh
+2. Curling
+3. Figure Skating
+4. Ice Hockey
+5. Luge
+6. Short Track Speed Skating
+7. Skeleton
+8. Speed Skating
+
+--- WINTER SPORTS (SNOW) ---
+1. Alpine Skiing
+2. Biathlon
+3. Cross-Country Skiing
+4. Freestyle Skiing
+5. Nordic Combined
+6. Ski Jumping
+7. Snowboard
+
+--- OTHER INDIVIDUAL SPORTS ---
+1. Breaking (Breakdancing)
+2. Equestrian (Dressage, Eventing, Jumping)
+3. Modern Pentathlon
+4. Skateboarding
+5. Sport Climbing
+6. Triathlon
+7. Weightlifting
